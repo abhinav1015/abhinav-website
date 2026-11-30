@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhinav Maharjan — Kubernetes & Cloud Native Infrastructure Engineer</title>
+  <meta name="description" content="Abhinav Maharjan — CKA & AWS SAA certified Kubernetes and Cloud Native Infrastructure Engineer from Lalitpur, Nepal. Helm, Argo CD, Terraform, HashiCorp Vault, observability and security." />
+  <meta property="og:title" content="Abhinav Maharjan — Kubernetes & Cloud Native Infrastructure Engineer" />
+  <meta property="og:description" content="CKA & AWS SAA certified. 6+ years across cloud-native infrastructure, networking and security." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.abhinavm.com.np/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1020'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='%2322d3ee' font-family='monospace' font-weight='700'>AM</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo mono">abhinav<span class="accent">@</span>k8s<span class="blink">_</span></a>
+    <nav class="nav-links">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="kbd-btn" id="openPalette" aria-label="Open command palette"><kbd>⌘</kbd><kbd>K</kbd></button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">◐</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- BENTO -->
+    <section class="bento">
+      <article class="card hero reveal">
+        <p class="mono muted">$ kubectl describe engineer abhinav</p>
+        <h1>Hi, I'm <span class="grad">Abhinav Maharjan</span></h1>
+        <h2>Kubernetes &amp; Cloud Native Infrastructure Engineer</h2>
+        <p class="lead">CKA &amp; AWS SAA certified, with 6+ years across cloud-native infrastructure, networking and security. I build Kubernetes platforms that are secure, observable and boring to operate.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn" href="assets/Abhinav-Maharjan-Resume.pdf" download>Download CV ↓</a>
+        </div>
+      </article>
+
+      <article class="card avatar-card reveal">
+        <svg class="avatar" viewBox="0 0 200 200" role="img" aria-label="Animated avatar">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+            </linearGradient>
+          </defs>
+          <circle cx="100" cy="100" r="92" fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="4 8" class="orbit"/>
+          <g class="wheel">
+            <polygon points="100,22 161,51 176,117 134,170 66,170 24,117 39,51" fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round"/>
+            <g stroke="url(#g)" stroke-width="5" stroke-linecap="round">
+              <line x1="100" y1="100" x2="100" y2="40"/><line x1="100" y1="100" x2="147" y2="63"/>
+              <line x1="100" y1="100" x2="158" y2="113"/><line x1="100" y1="100" x2="126" y2="154"/>
+              <line x1="100" y1="100" x2="74" y2="154"/><line x1="100" y1="100" x2="42" y2="113"/>
+              <line x1="100" y1="100" x2="53" y2="63"/>
+            </g>
+          </g>
+          <circle cx="100" cy="100" r="34" class="core"/>
+          <text x="100" y="111" text-anchor="middle" class="initials">AM</text>
+          <circle r="5" fill="#22d3ee" class="pod"><animateMotion dur="6s" repeatCount="indefinite" path="M100,8 a92,92 0 1,1 -0.1,0"/></circle>
+        </svg>
+        <span class="status"><span class="dot"></span> Open to opportunities</span>
+      </article>
+
+      <article class="card loc reveal">
+        <p class="label">📍 Based in</p>
+        <p class="big">Lalitpur, Nepal</p>
+        <p class="mono muted" id="clock">--:--</p>
+        <p class="muted small">UTC+5:45</p>
+      </article>
+
+      <article class="card stats reveal">
+        <div><span class="num" data-to="6">0</span><span class="plus">+</span><p>years in infra &amp; security</p></div>
+        <div><span class="num" data-to="3">0</span><p>certifications</p></div>
+        <div><span class="num" data-to="20">0</span><span class="plus">+</span><p>engineers trained on Vault</p></div>
+      </article>
+
+      <article class="card certs reveal">
+        <p class="label">Certifications</p>
+        <ul class="badges">
+          <li><span class="badge-ic">☸</span>Certified Kubernetes Administrator (CKA)</li>
+          <li><span class="badge-ic">☁</span>AWS Solutions Architect – Associate</li>
+          <li><span class="badge-ic">🛡</span>Certified Network Security Specialist (CNSS)</li>
+        </ul>
+      </article>
+
+      <article class="card stack reveal">
+        <p class="label">Tech stack</p>
+        <div class="chips">
+          <span>Kubernetes</span><span>K3s / RKE2</span><span>Helm</span><span>Argo CD</span><span>Istio</span>
+          <span>Terraform</span><span>AWS EKS</span><span>HashiCorp Vault</span><span>GitLab CI/CD</span>
+          <span>Harbor</span><span>Trivy</span><span>SigNoz</span><span>OpenTelemetry</span><span>ELK</span>
+          <span>Wazuh</span><span>PostgreSQL</span><span>Python</span><span>Bash</span><span>Linux</span>
+        </div>
+      </article>
+
+      <article class="card terminal reveal">
+        <div class="term-bar"><i></i><i></i><i></i><span class="mono">~/now</span></div>
+        <pre class="mono" id="term"></pre>
+      </article>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h3 class="section-title"><span class="mono accent">01.</span> Experience</h3>
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="tl-head"><h4>DevOps &amp; Implementation Engineer</h4><span class="mono muted">09/2024 — Present</span></div>
+          <p class="company">Clusus Information Solutions</p>
+          <ul>
+            <li>Built custom Helm charts to automate deployments across AWS EKS and on-prem K3s bank infrastructure for high-availability production.</li>
+            <li>Led end-to-end deployment of <b>PS Payhub</b>, a real-time payment platform, with environment-specific Helm values across dev, staging and prod.</li>
+            <li>Automated AWS provisioning with Terraform modules: VPC, IAM, EKS, security groups and managed databases.</li>
+            <li>Centralised secrets with HashiCorp Vault, removing plaintext secrets across Spring Boot microservices, and led Vault adoption for 20+ engineers.</li>
+            <li>Ran GitLab CI/CD with SAST, Trivy, Harbor and Helm; administered private Harbor registries with RBAC.</li>
+            <li>Set up SigNoz observability (metrics, distributed tracing, logs) for production microservices.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h4>Threat Detection Engineer / SOC Analyst</h4><span class="mono muted">05/2022 — 04/2024</span></div>
+          <p class="company">Vairav Tech</p>
+          <ul>
+            <li>Wrote a Python tool converting 3,000+ Sigma rules into Trident-compatible detections.</li>
+            <li>Threat hunting, incident response and threat intel on Logpoint, ELK and Trident SIEMs.</li>
+            <li>Built and validated detections with MITRE ATT&amp;CK and Atomic Red Team; tuned rules to cut false positives.</li>
+            <li>Deployed ELK + Wazuh for centralised logging, FIM and alerting; performed malware analysis.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h4>Jr. System Administrator</h4><span class="mono muted">01/2022 — 05/2022</span></div>
+          <p class="company">Access World Tech</p>
+          <ul>
+            <li>Hardened Linux mail, DNS and FTP servers; managed email security gateways, cPanel/WHM and VMware vCenter.</li>
+            <li>Monitored infrastructure with Nagios and Cacti.</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <div class="tl-head"><h4>L1 Support</h4><span class="mono muted">12/2019 — 01/2022</span></div>
+          <p class="company">Sky Broadband</p>
+          <ul>
+            <li>Configured Cisco switches and OLTs (VLANs, ports); monitored networks with Observium and Nagios.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h3 class="section-title"><span class="mono accent">02.</span> Featured project</h3>
+      <article class="card project reveal">
+        <div class="project-text">
+          <p class="mono muted">homelab / production-grade</p>
+          <h4>Kubernetes HomeLab Infrastructure</h4>
+          <p>A highly available K3s-based Kubernetes platform with an external CloudNativePG PostgreSQL cluster, using OPNsense HAProxy for resilient database traffic routing. Centralised identity with LLDAP and Keycloak, with services exposed through Traefik Ingress.</p>
+          <div class="chips small-chips"><span>K3s</span><span>CloudNativePG</span><span>OPNsense</span><span>HAProxy</span><span>Keycloak</span><span>LLDAP</span><span>Traefik</span></div>
+          <a class="btn" href="https://github.com/abhinav1015" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+        <div class="diagram" aria-hidden="true">
+          <div class="node edge">Traefik Ingress</div>
+          <div class="arrow">↓</div>
+          <div class="node k8s">K3s HA Cluster<small>control plane × 3</small></div>
+          <div class="row">
+            <div class="col"><div class="arrow">↓</div><div class="node">Keycloak + LLDAP<small>identity</small></div></div>
+            <div class="col"><div class="arrow">↓</div><div class="node">OPNsense HAProxy</div><div class="arrow">↓</div><div class="node db">CloudNativePG<small>primary + replicas</small></div></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- WRITING -->
+    <section id="writing" class="section">
+      <h3 class="section-title"><span class="mono accent">03.</span> Writing</h3>
+      <div class="posts" id="posts">
+        <p class="muted">Loading posts from Medium…</p>
+      </div>
+      <a class="btn" href="https://medium.com/@maharjanabhinav0" target="_blank" rel="noopener">All posts on Medium →</a>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <h3 class="section-title"><span class="mono accent">04.</span> Education</h3>
+      <div class="edu">
+        <div class="card reveal"><p class="mono muted">2024</p><h4>Master's in Information Technology</h4><p class="muted">Patan Multiple Campus, Lalitpur</p></div>
+        <div class="card reveal"><p class="mono muted">2021</p><h4>BSc. Computer Science &amp; IT</h4><p class="muted">Nagarjuna College of IT, Lalitpur</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact reveal">
+      <h3 class="section-title"><span class="mono accent">05.</span> Let's build something reliable</h3>
+      <p class="lead">Platform engineering, Kubernetes, DevSecOps or cloud infrastructure: my inbox is open.</p>
+      <div class="contact-grid">
+        <a class="card c-link" href="https://www.linkedin.com/in/abhinav-maharjan-17a849153/" target="_blank" rel="noopener"><span>LinkedIn</span><b>abhinav-maharjan →</b></a>
+        <a class="card c-link" href="https://github.com/abhinav1015" target="_blank" rel="noopener"><span>GitHub</span><b>abhinav1015 →</b></a>
+        <a class="card c-link" href="https://medium.com/@maharjanabhinav0" target="_blank" rel="noopener"><span>Medium</span><b>@maharjanabhinav0 →</b></a>
+        <a class="card c-link" href="tel:+9779843987494"><span>Phone</span><b>+977 9843987494</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono muted">
+    <span>© <span id="year"></span> Abhinav Maharjan</span>
+    <span>deployed with ❤ — no pods were harmed</span>
+  </footer>
+
+  <!-- COMMAND PALETTE -->
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box" role="dialog" aria-label="Command palette">
+      <input id="paletteInput" placeholder="Type a command or search…" autocomplete="off" />
+      <ul id="paletteList"></ul>
+      <p class="palette-hint mono muted">↑↓ navigate · ↵ select · esc close</p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
